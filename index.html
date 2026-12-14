@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayon Ceremony — Muhammad Awais Yousaf | Thursday, 24 December 2026</title>
+  <meta name="description" content="You are cordially invited to the Mayon Ceremony in honour of Muhammad Awais Yousaf on Thursday, 24 December 2026 at 7:00 PM at our residence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Floating Marigold Petals & Golden Sparkles -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- OPENING SCREEN -->
+  <section id="opening-screen" aria-label="Invitation Opening">
+    <div class="opening-bg-image" aria-hidden="true"></div>
+    <div class="opening-curtain-left" aria-hidden="true"></div>
+    <div class="opening-curtain-right" aria-hidden="true"></div>
+
+    <div class="opening-card">
+      <!-- Golden Corner Ornaments -->
+      <svg class="corner-ornament corner-tl" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M4 4H40C24 4 14 14 14 30V4H4Z" fill="#D4AF37" fill-opacity="0.22"/>
+        <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+      </svg>
+      <svg class="corner-ornament corner-tr" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M4 4H40C24 4 14 14 14 30V4H4Z" fill="#D4AF37" fill-opacity="0.22"/>
+        <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+      </svg>
+      <svg class="corner-ornament corner-bl" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M4 4H40C24 4 14 14 14 30V4H4Z" fill="#D4AF37" fill-opacity="0.22"/>
+        <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+      </svg>
+      <svg class="corner-ornament corner-br" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M4 4H40C24 4 14 14 14 30V4H4Z" fill="#D4AF37" fill-opacity="0.22"/>
+        <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+      </svg>
+
+      <!-- Marigold Garland Crown -->
+      <div style="margin-bottom: 0.75rem;" aria-hidden="true">
+        <svg width="160" height="36" viewBox="0 0 160 36" fill="none" style="margin: 0 auto; display: block;">
+          <path d="M10 10C45 30 115 30 150 10" stroke="#C69214" stroke-width="1.8" stroke-dasharray="3 4"/>
+          <circle cx="32" cy="18" r="7" fill="#F6C324" stroke="#B8860B" stroke-width="1.2"/>
+          <circle cx="56" cy="24" r="8" fill="#FFD147" stroke="#C69214" stroke-width="1.2"/>
+          <circle cx="80" cy="26" r="9.5" fill="#F6C324" stroke="#9E6F09" stroke-width="1.4"/>
+          <circle cx="104" cy="24" r="8" fill="#FFD147" stroke="#C69214" stroke-width="1.2"/>
+          <circle cx="128" cy="18" r="7" fill="#F6C324" stroke="#B8860B" stroke-width="1.2"/>
+        </svg>
+      </div>
+
+      <p class="font-arabic" style="font-size: clamp(1.65rem, 4vw, 2.3rem); color: var(--mustard-deep); line-height: 1.5; margin-bottom: 0.5rem;">
+        بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+      </p>
+
+      <p class="font-serif-elegant" style="font-size: 1.15rem; font-style: italic; color: var(--bronze-soft); letter-spacing: 0.06em; margin-bottom: 1.25rem;">
+        A Celebration of Love &amp; Blessings
+      </p>
+
+      <div class="floral-divider" aria-hidden="true">
+        <span style="color: var(--mustard-deep); font-size: 1.1rem;">✦</span>
+      </div>
+
+      <h1 class="font-display gold-gradient-text" style="font-size: clamp(1.7rem, 4.5vw, 2.55rem); font-weight: 700; letter-spacing: 0.08em; margin: 0.75rem 0 0.5rem;">
+        MAYON CEREMONY
+      </h1>
+
+      <p class="font-serif-elegant" style="font-size: clamp(1.5rem, 4vw, 2.2rem); font-weight: 700; color: var(--bronze); letter-spacing: 0.06em; margin-bottom: 1.75rem;">
+        MUHAMMAD AWAIS YOUSAF
+      </p>
+
+      <button id="open-invitation-btn" type="button" class="btn-royal" style="font-size: 0.92rem;">
+        <span>OPEN INVITATION</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- STICKY TOP NAVIGATION -->
+  <header class="top-nav">
+    <nav class="nav-inner" aria-label="Primary Navigation">
+      <a href="#invitation" class="font-display gold-gradient-text" style="font-size: 1.05rem; font-weight: 700; text-decoration: none; white-space: nowrap;">
+        Mayon Mubarak
+      </a>
+      <ul class="nav-links">
+        <li><a href="#invitation">Invitation</a></li>
+        <li><a href="#save-the-date">Save the Date</a></li>
+        <li><a href="#dholki">Dholki</a></li>
+        <li><a href="#prayers">Prayers</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MAIN INVITATION CARD -->
+    <section id="invitation" class="section-wrap bg-jaali">
+      <div class="container-narrow reveal">
+        <div class="royal-card">
+          <svg class="corner-ornament corner-tl" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+          </svg>
+          <svg class="corner-ornament corner-tr" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+          </svg>
+          <svg class="corner-ornament corner-bl" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+          </svg>
+          <svg class="corner-ornament corner-br" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M4 4H46M4 4V46M12 12C22 12 28 18 28 28M12 12C12 22 18 28 28 28" stroke="#B8860B" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="14" cy="14" r="3" fill="#F6C324"/>
+          </svg>
+
+          <!-- Marigold Accent Banner -->
+          <div style="max-width: 680px; margin: 0 auto 1.75rem; border-radius: 18px; overflow: hidden; border: 1.5px solid var(--gold); box-shadow: 0 10px 26px rgba(184, 134, 11, 0.16);">
+            <img src="assets/mayon-backdrop.jpg" alt="Pakistani Mayon Marigold Backdrop" style="width: 100%; height: 220px; object-fit: cover; display: block;" />
+          </div>
+
+          <p class="font-arabic" style="font-size: clamp(1.75rem, 4.5vw, 2.45rem); color: var(--mustard-deep); line-height: 1.55;">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+          </p>
+
+          <p class="font-serif-elegant" style="font-size: 1.25rem; font-style: italic; color: var(--bronze-soft); margin-top: 0.4rem;">
+            A Celebration of Love &amp; Blessings
+          </p>
+
+          <div class="floral-divider" aria-hidden="true">
+            <span style="color: var(--mustard-deep);">❀</span>
+          </div>
+
+          <p class="font-serif-elegant" style="font-size: clamp(1.15rem, 2.5vw, 1.38rem); color: var(--bronze); max-width: 660px; margin: 0 auto; line-height: 1.75;">
+            With the blessings of Allah Almighty and the love of our families,<br />
+            We joyfully invite you to join us in celebrating the beautiful occasion of
+          </p>
+
+          <h2 class="font-display gold-gradient-text" style="font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; letter-spacing: 0.08em; margin: 1.35rem 0 0.5rem;">
+            MAYON CEREMONY
+          </h2>
+
+          <p class="font-serif-elegant" style="font-size: 1.2rem; font-style: italic; color: var(--bronze-soft); margin-bottom: 0.35rem;">
+            In Honour of
+          </p>
+
+          <p class="font-display" style="font-size: clamp(1.55rem, 4vw, 2.35rem); font-weight: 700; color: var(--bronze); letter-spacing: 0.06em; margin-bottom: 1.25rem;">
+            MUHAMMAD AWAIS YOUSAF
+          </p>
+
+          <div class="floral-divider" aria-hidden="true">
+            <span style="color: var(--mustard-deep);">✦</span>
+          </div>
+
+          <p class="font-serif-elegant" style="font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--bronze-soft); max-width: 580px; margin: 0 auto;">
+            Your presence and blessings will make our celebration even more special.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAVE THE DATE SECTION -->
+    <section id="save-the-date" class="section-wrap" style="background: linear-gradient(180deg, #FFFDF7 0%, #FFF7DE 100%);">
+      <div class="container-wide reveal" style="text-align: center;">
+        <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--mustard-deep);">
+          Mark Your Calendar
+        </p>
+        <h2 class="font-display gold-gradient-text" style="font-size: clamp(1.85rem, 4.5vw, 2.75rem); font-weight: 700; margin-top: 0.35rem;">
+          SAVE THE DATE
+        </h2>
+        <p class="font-serif-elegant" style="font-size: 1.35rem; font-weight: 600; color: var(--bronze); letter-spacing: 0.12em; margin-top: 0.25rem;">
+          MAYON CEREMONY
+        </p>
+
+        <div class="details-grid">
+          <!-- DATE -->
+          <div class="detail-box">
+            <div class="icon-circle" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <p style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; color: var(--mustard-deep); text-transform: uppercase;">
+              DATE
+            </p>
+            <p class="font-serif-elegant" style="font-size: 1.45rem; font-weight: 700; color: var(--bronze); margin-top: 0.45rem;">
+              Thursday, 24 December 2026
+            </p>
+          </div>
+
+          <!-- TIME -->
+          <div class="detail-box">
+            <div class="icon-circle" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <p style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; color: var(--mustard-deep); text-transform: uppercase;">
+              TIME
+            </p>
+            <p class="font-serif-elegant" style="font-size: 1.45rem; font-weight: 700; color: var(--bronze); margin-top: 0.45rem;">
+              7:00 PM
+            </p>
+          </div>
+
+          <!-- VENUE -->
+          <div class="detail-box">
+            <div class="icon-circle" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <p style="font-size: 0.78rem; font-weight: 700; letter-spacing: 0.2em; color: var(--mustard-deep); text-transform: uppercase;">
+              VENUE
+            </p>
+            <p class="font-serif-elegant" style="font-size: 1.45rem; font-weight: 700; color: var(--bronze); margin-top: 0.45rem;">
+              At Our Residence
+            </p>
+          </div>
+        </div>
+
+        <!-- Countdown Timer -->
+        <div style="margin-top: 2.75rem;">
+          <p class="font-serif-elegant" style="font-size: 1.25rem; font-style: italic; color: var(--bronze-soft);">
+            Counting down to the blessed evening (PKT)
+          </p>
+          <div id="countdown-grid" class="countdown-grid">
+            <div class="countdown-cell">
+              <div id="cd-days" class="countdown-num">00</div>
+              <div class="countdown-label">Days</div>
+            </div>
+            <div class="countdown-cell">
+              <div id="cd-hours" class="countdown-num">00</div>
+              <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-cell">
+              <div id="cd-mins" class="countdown-num">00</div>
+              <div class="countdown-label">Minutes</div>
+            </div>
+            <div class="countdown-cell">
+              <div id="cd-secs" class="countdown-num">00</div>
+              <div class="countdown-label">Seconds</div>
+            </div>
+          </div>
+          <p id="countdown-status" class="font-serif-elegant" style="display: none; font-size: 1.5rem; font-weight: 700; color: var(--mustard-deep); margin-top: 1.25rem;">
+            Mayon Mubarak! The Celebration Has Begun!
+          </p>
+        </div>
+
+        <div style="margin-top: 2.25rem;">
+          <button id="add-calendar-btn" type="button" class="btn-royal" style="font-size: 0.84rem; padding: 0.85rem 1.85rem;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <span>Add to Calendar (.ics)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRADITIONAL CELEBRATION SECTION (DHOLKI & CELEBRATION) -->
+    <section id="dholki" class="section-wrap bg-jaali">
+      <div class="container-wide reveal">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 2.5rem;">
+          <div style="display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem;">
+            <span class="note-float" style="color: var(--mustard-deep); font-size: 1.2rem;" aria-hidden="true">♪</span>
+            <p style="font-size: 0.82rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mustard-deep);">
+              DHOLKI &amp; CELEBRATION
+            </p>
+            <span class="note-float" style="color: var(--mustard-deep); font-size: 1.2rem; animation-delay: 0.6s;" aria-hidden="true">♫</span>
+          </div>
+
+          <h2 class="font-display gold-gradient-text" style="font-size: clamp(1.7rem, 4.2vw, 2.55rem); font-weight: 700; line-height: 1.25;">
+            A Night Full of Dholki, Dance &amp; Desi Vibes
+          </h2>
+
+          <p class="font-serif-elegant" style="font-size: 1.22rem; color: var(--bronze-soft); margin-top: 0.9rem;">
+            Get ready for an unforgettable evening filled with music, laughter, dance and endless family fun. Let's celebrate our brother's special moments with traditional beats and beautiful memories!
+          </p>
+        </div>
+
+        <!-- 3D Cartoon Illustration: 1 Groom + 5 Sisters Applying Ubtan -->
+        <div class="dholki-frame" style="max-width: 880px; margin: 0 auto;">
+          <img src="assets/dholki-illustration.jpg" alt="3D illustration of one Pakistani groom and five sisters celebrating the Mayon ceremony and applying ubtan" />
+        </div>
+
+        <!-- Three Dholki Highlights -->
+        <div class="highlights-grid">
+          <article class="highlight-card">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+              <span class="icon-circle" style="width: 44px; height: 44px; margin: 0; flex-shrink: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+                </svg>
+              </span>
+              <h3 class="font-serif-elegant" style="font-size: 1.32rem; font-weight: 700; color: var(--bronze); line-height: 1.2;">
+                Come Celebrate Our Brother’s Dholki
+              </h3>
+            </div>
+            <p style="font-size: 0.94rem; color: var(--bronze-soft);">
+              Gather with family and friends for a joyful celebration filled with love, laughter, music and unforgettable moments as we celebrate our beloved brother's Dholki.
+            </p>
+          </article>
+
+          <article class="highlight-card">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+              <span class="icon-circle" style="width: 44px; height: 44px; margin: 0; flex-shrink: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="12" rx="9" ry="5"/><path d="M3 12v4c0 2.76 4.03 5 9 5s9-2.24 9-5v-4"/>
+                </svg>
+              </span>
+              <h3 class="font-serif-elegant" style="font-size: 1.32rem; font-weight: 700; color: var(--bronze); line-height: 1.2;">
+                Dholki Bajegi, Khushiyan Sajengi
+              </h3>
+            </div>
+            <p style="font-size: 0.94rem; color: var(--bronze-soft);">
+              Feel the rhythm of traditional Dholki beats, enjoy desi wedding songs and celebrate every moment with happiness, claps and cheerful family vibes.
+            </p>
+          </article>
+
+          <article class="highlight-card">
+            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+              <span class="icon-circle" style="width: 44px; height: 44px; margin: 0; flex-shrink: 0;" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
+                </svg>
+              </span>
+              <h3 class="font-serif-elegant" style="font-size: 1.32rem; font-weight: 700; color: var(--bronze); line-height: 1.2;">
+                Let’s Dance Into Wedding Season!
+              </h3>
+            </div>
+            <p style="font-size: 0.94rem; color: var(--bronze-soft);">
+              Get your dancing shoes ready! From energetic dance performances to spontaneous family dance moments, let's make this wedding season unforgettable.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEARTFELT PRAYERS SECTION -->
+    <section id="prayers" class="section-wrap" style="background: linear-gradient(180deg, #FFFDF7 0%, #FDF2CF 100%);">
+      <div class="container-wide reveal">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto;">
+          <p style="font-size: 0.8rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--mustard-deep);">
+            Blessings &amp; Duas
+          </p>
+          <h2 class="font-display gold-gradient-text" style="font-size: clamp(1.75rem, 4.2vw, 2.55rem); font-weight: 700; margin-top: 0.35rem;">
+            HEARTFELT PRAYERS
+          </h2>
+          <p class="font-serif-elegant" style="font-size: 1.2rem; color: var(--bronze-soft); margin-top: 0.5rem;">
+            Share your warm wishes and heartfelt duas for Muhammad Awais Yousaf as he steps into this blessed new chapter.
+          </p>
+        </div>
+
+        <div class="prayers-layout">
+          <!-- Dua Submission Form -->
+          <div class="form-card">
+            <h3 class="font-serif-elegant" style="font-size: 1.5rem; font-weight: 700; color: var(--bronze); margin-bottom: 1rem;">
+              Send Your Blessings
+            </h3>
+
+            <form id="dua-form" style="display: flex; flex-direction: column; gap: 1rem;">
+              <div>
+                <label for="dua-name" style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--bronze); margin-bottom: 0.35rem;">
+                  Your Name *
+                </label>
+                <input id="dua-name" type="text" required maxlength="80" placeholder="e.g., Bilal Ahmed" class="input-field" />
+              </div>
+
+              <div>
+                <label for="dua-family" style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--bronze); margin-bottom: 0.35rem;">
+                  Family Name *
+                </label>
+                <input id="dua-family" type="text" required maxlength="80" placeholder="e.g., Malik Family" class="input-field" />
+              </div>
+
+              <div>
+                <label for="dua-message" style="display: block; font-size: 0.82rem; font-weight: 600; color: var(--bronze); margin-bottom: 0.35rem;">
+                  Your Heartfelt Dua *
+                </label>
+                <textarea id="dua-message" rows="4" required maxlength="500" placeholder="May Allah bless this union with endless love, barakah, and happiness..." class="input-field" style="resize: vertical;"></textarea>
+              </div>
+
+              <button id="submit-dua-btn" type="submit" class="btn-royal" style="width: 100%; font-size: 0.86rem;">
+                <span>Submit Heartfelt Dua</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Success Animation Banner -->
+            <div id="dua-success-box" style="display: none; margin-top: 1.25rem; padding: 1.25rem; border-radius: 16px; background: linear-gradient(135deg, #FFF9E8, #FDE8A6); border: 1.5px solid var(--gold); text-align: center; animation: fadeUp 0.45s ease;">
+              <div style="width: 46px; height: 46px; margin: 0 auto 0.5rem; border-radius: 9999px; background: var(--mustard); color: #FFFDF7; display: flex; align-items: center; justify-content: center; font-size: 1.35rem;">
+                ✓
+              </div>
+              <p class="font-serif-elegant" style="font-size: 1.25rem; font-weight: 700; color: var(--bronze);">
+                JazakAllah Khair!
+              </p>
+              <p style="font-size: 0.88rem; color: var(--bronze-soft); margin-top: 0.2rem;">
+                Your heartfelt dua has been saved and added to our blessings wall.
+              </p>
+            </div>
+          </div>
+
+          <!-- Blessings Wall -->
+          <div class="form-card">
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; gap: 0.5rem;">
+              <h3 class="font-serif-elegant" style="font-size: 1.5rem; font-weight: 700; color: var(--bronze);">
+                Blessings Wall
+              </h3>
+              <span id="duas-count-badge" style="font-size: 0.78rem; font-weight: 700; background: var(--cream-warm); border: 1px solid var(--gold); color: var(--mustard-deep); padding: 0.25rem 0.7rem; border-radius: 9999px;">
+                0 Duas
+              </span>
+            </div>
+
+            <div id="duas-wall" class="duas-wall">
+              <p style="font-size: 0.9rem; color: var(--bronze-soft); text-align: center; padding: 2rem 0;">
+                Loading heartfelt prayers...
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="background: #2E1E0F; color: #FDF2CF; padding: 3rem 1.25rem 5rem; text-align: center; border-top: 3px solid var(--gold);">
+    <div class="container-narrow">
+      <p class="font-arabic" style="font-size: 1.65rem; color: var(--sunshine-bright); margin-bottom: 0.5rem;">
+        بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
+      </p>
+      <p class="font-display" style="font-size: 1.2rem; color: var(--gold-light); letter-spacing: 0.08em; margin-top: 0.75rem;">
+        MAYON CEREMONY — MUHAMMAD AWAIS YOUSAF
+      </p>
+      <p style="font-size: 0.92rem; color: #EBD596; margin-top: 0.4rem;">
+        Thursday, 24 December 2026 &nbsp;·&nbsp; 7:00 PM &nbsp;·&nbsp; At Our Residence
+      </p>
+      <div style="margin-top: 1.75rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+        <button id="open-admin-btn" type="button" style="background: transparent; border: 1px solid rgba(243, 229, 171, 0.45); color: #F3E5AB; padding: 0.45rem 1rem; border-radius: 9999px; font-size: 0.78rem; cursor: pointer;">
+          Private Admin Dashboard
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING MUSIC TOGGLE -->
+  <button id="music-toggle" type="button" aria-label="Toggle Background Music">
+    <span class="eq-bars" aria-hidden="true">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </span>
+    <span id="music-label">Play Music</span>
+  </button>
+
+  <!-- PRIVATE ADMIN DASHBOARD MODAL -->
+  <div id="admin-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+    <div class="modal-panel">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid rgba(212, 175, 55, 0.4); padding-bottom: 0.85rem; margin-bottom: 1.25rem;">
+        <div>
+          <h2 id="admin-title" class="font-display gold-gradient-text" style="font-size: 1.35rem; font-weight: 700;">
+            Private Admin Dashboard
+          </h2>
+          <p id="supabase-status-text" style="font-size: 0.78rem; color: var(--bronze-soft); margin-top: 0.15rem;">
+            Storage: Local Browser Cache (Add Supabase keys in config.js for live sync)
+          </p>
+        </div>
+        <button id="close-admin-btn" type="button" style="background: var(--cream-warm); border: 1px solid var(--gold); border-radius: 9999px; width: 36px; height: 36px; font-weight: 700; cursor: pointer; color: var(--bronze);">
+          ✕
+        </button>
+      </div>
+
+      <!-- Passcode Gate -->
+      <div id="admin-auth-gate" style="text-align: center; padding: 1.5rem 0;">
+        <p style="font-size: 0.95rem; color: var(--bronze); margin-bottom: 1rem;">
+          Enter the admin passcode to view and manage submitted heartfelt duas (default: <code>mayon2026</code>).
+        </p>
+        <div style="display: flex; gap: 0.6rem; max-width: 340px; margin: 0 auto;">
+          <input id="admin-passcode-input" type="password" placeholder="Enter passcode" class="input-field" />
+          <button id="admin-login-btn" type="button" class="btn-royal" style="padding: 0.7rem 1.25rem; font-size: 0.8rem;">
+            Unlock
+          </button>
+        </div>
+        <p id="admin-auth-error" style="display: none; color: #B91C1C; font-size: 0.82rem; margin-top: 0.6rem;">
+          Incorrect passcode. Please try again.
+        </p>
+      </div>
+
+      <!-- Admin Content -->
+      <div id="admin-content" style="display: none;">
+        <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; justify-content: space-between; margin-bottom: 1rem;">
+          <input id="admin-search-input" type="search" placeholder="Search by name, family, or dua..." class="input-field" style="max-width: 300px;" />
+          <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+            <button id="admin-export-btn" type="button" class="btn-royal" style="padding: 0.6rem 1.1rem; font-size: 0.76rem;">
+              Export CSV
+            </button>
+            <button id="admin-refresh-btn" type="button" style="padding: 0.6rem 1.1rem; font-size: 0.76rem; border-radius: 9999px; border: 1.5px solid var(--gold); background: var(--cream); color: var(--bronze); font-weight: 600; cursor: pointer;">
+              Refresh
+            </button>
+          </div>
+        </div>
+
+        <div id="admin-duas-list" style="display: flex; flex-direction: column; gap: 0.75rem;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
